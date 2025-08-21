@@ -1,0 +1,11 @@
+{
+  "@@locale": "en",
+  "appName": "Veilux Connect",
+  "@appName": {},
+  "home_title": "Welcome",
+  "@home_title": {},
+  "home_subtitle": "Make your moments worth telling with Veilux",
+  "@home_subtitle": {},
+  "btn_get_started": "Get Started",
+  "@btn_get_started": {}
+}

@@ -1,0 +1,29 @@
+# Flutter/Dart
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+build/
+
+# Platform specifics
+**/ios/Flutter/ephemeral/
+**/ios/Pods/
+**/macos/Flutter/ephemeral/
+**/macos/Pods/
+**/linux/flutter/ephemeral/
+**/windows/flutter/ephemeral/
+**/android/.gradle/
+**/android/local.properties
+
+# IDEs
+.vscode/
+.idea/
+*.iml
+
+# Misc
+.DS_Store
+*.log
+
+# Secrets
+**/google-services.json
+**/GoogleService-Info.plist

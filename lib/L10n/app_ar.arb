@@ -1,0 +1,11 @@
+{
+  "@@locale": "ar",
+  "appName": "Veilux Connect",
+  "@appName": {},
+  "home_title": "مرحبًا",
+  "@home_title": {},
+  "home_subtitle": "أجعل لحظاتك تستحق أن تروي مع Veilux",
+  "@home_subtitle": {},
+  "btn_get_started": "ابدأ الآن",
+  "@btn_get_started": {}
+}
